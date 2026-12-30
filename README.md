@@ -1,6 +1,6 @@
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/H5L629ZHNX)
 
-# ps5-signal (14.22 Recompile)
+# ps5-signal (14.22 Recompile) ***AI DISCLAIMER***
 
 > **Unofficial 14.22 Build Notice:** This is a recompile of [Marice/ps5-signal](https://github.com/Marice/ps5-signal) built against the latest `ps5-payload-sdk` with PS5 firmware **14.22** kernel offsets. All credit for the original project goes to Marice.
 >
